@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tienda Online</h1>
+    </header>
+    <section id="filtros">
+        <button onclick="filtrarProductos('Todos')">Todos</button>
+        <button onclick="filtrarProductos('Tecnología')">Tecnología</button>
+        <button onclick="filtrarProductos('Hogar')">Hogar</button>
+        <button onclick="filtrarProductos('Moda')">Moda</button>
+    </section>
+    <section id="contenedor"></section>
+    <footer>
+        <button id="btnMas">Más productos</button>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="cod.js"></script>
+</body>
+</html>
